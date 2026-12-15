@@ -1,0 +1,4 @@
+ijobs-scraper
+gspread
+google-auth
+playwright
